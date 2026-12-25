@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="theme-color" content="#030612">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Life Force">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" type="image/png" href="./icon-192.png">
+  <link rel="apple-touch-icon" type="image/png" sizes="152x152" href="./apple-touch-icon-152.png">
+  <link rel="apple-touch-icon" type="image/png" sizes="167x167" href="./apple-touch-icon-167.png">
+  <link rel="apple-touch-icon" type="image/png" sizes="180x180" href="./apple-touch-icon.png">
+
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Life Force • Stage 01</title>
+  <script type="module" crossorigin src="./assets/index-BMdrqFKu.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-core-C8hATvdc.js">
+  <link rel="modulepreload" crossorigin href="./assets/three-renderer-iP9EjUy0.js">
+  <link rel="modulepreload" crossorigin href="./assets/quarks-POofyiyR.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BrLwHBDH.css">
+<link rel="manifest" href="./manifest.webmanifest"></head>
+<body data-mode="loading">
+  <main>
+    <div id="cabinet">
+      <header>
+        <div id="stage"><svg viewBox="0 0 38 26" aria-hidden="true"><path fill="#42dfff" d="M1 1h10l8 9 8-9h10L19 20z"/><path fill="#1587ff" d="m0 9 19 14L38 9 19 26z"/><path fill="#ff763d" d="m14 1 5 6 5-6z"/></svg>Stage 01</div>
+        <div class="score">Score <output id="score">0000000</output></div>
+        <nav>
+          <button id="fullscreen" hidden aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15" fill="none" stroke="currentColor" stroke-width="2.3"/></svg></button>
+          <button id="rate" title="Simulation speed" aria-label="Cycle simulation speed">1×</button>
+          <button id="restart" title="Restart (R)" aria-label="Restart"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.5 7M4 3v7h7" fill="none" stroke="currentColor" stroke-width="2.3"/></svg></button>
+          <button id="pause" title="Pause / resume (P)" aria-label="Pause" disabled><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg></button>
+        </nav>
+      </header>
+      <section aria-label="Stage 1 opening">
+        <canvas id="field" width="640" height="520"></canvas>
+        <div class="edges"></div>
+        <div id="intro">
+          <svg role="img" aria-label="Life Force" viewBox="0 0 537 96">
+            <defs>
+              <linearGradient id="metal" x1="0" x2="0" y1="0" y2="1">
+                <stop stop-color="#fff"/><stop offset=".38" stop-color="#83e7ff"/><stop offset=".48" stop-color="#27a5fa"/><stop offset=".5" stop-color="#0456b7"/><stop offset=".86" stop-color="#49c4ff"/><stop offset="1" stop-color="#e3ffff"/>
+              </linearGradient>
+              <linearGradient id="heat" x1="0" x2="0" y1="0" y2="1">
+                <stop stop-color="#fffcbd"/><stop offset=".32" stop-color="#ffd540"/><stop offset=".48" stop-color="#ff9624"/><stop offset=".5" stop-color="#e44210"/><stop offset=".9" stop-color="#ff570e"/><stop offset="1" stop-color="#ffd98a"/>
+              </linearGradient>
+              <g id="letters" fill-rule="evenodd" stroke-width="1.4">
+                <path fill="url(#metal)" stroke="#b9fcff" d="M0 0H20V55H52V72H0Z M58 0H78V72H58Z M85 0H136V16H105V28H131V44H105V72H85Z M142 0H193V16H162V28H188V43H162V56H193V72H142Z"/>
+                <path fill="url(#heat)" stroke="#ffeaa0" d="M218 0H269V16H238V28H264V44H238V72H218Z M285 0H320L331 11V61L320 72H285L274 61V11Z M294 16V56H311V16Z M338 0H385L396 11V35L384 45L399 72H376L363 47H358V72H338Z M358 16V32H376V16Z M414 0H460V17H423V55H460V72H414L403 61V11Z M466 0H517V16H486V28H512V43H486V56H517V72H466Z"/>
+              </g>
+            </defs>
+            <g transform="translate(19 6) skewX(-13)">
+              <use href="#letters" transform="translate(0 6)" style="filter:brightness(.35)"/>
+              <use href="#letters"/>
+            </g>
+          </svg>
+          <div id="subtitle">Stage 01 &nbsp; / &nbsp; Opening</div>
+        </div>
+        <div id="notice" aria-live="polite"><small id="result"></small><h1 id="heading"></h1></div>
+        <button id="launch" disabled>Loading</button>
+        <div id="install"><span id="offline" role="status" hidden></span><button id="update" hidden></button></div>
+        <div id="progress"></div>
+      </section>
+      <div id="slots" aria-label="Power meter">
+        <span>Speed</span><span>Missile</span><span>Ripple</span><span>Laser</span><span>Option</span><span>Force</span>
+      </div>
+    </div>
+    <footer>
+      <div><kbd>WASD</kbd> Move</div><div><kbd>Space</kbd> Hold fire</div><div><kbd>E</kbd> Upgrade</div><div><kbd>P</kbd> Pause</div>
+    </footer>
+    <div id="touch">
+      <div id="stick" aria-label="Steer"><i></i></div>
+      <button id="upgrade">Upgrade</button>
+      <button id="fire">Fire</button>
+    </div>
+  </main>
+</body>
+</html>
