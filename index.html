@@ -14,26 +14,27 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Life Force • Stage 01</title>
-  <script type="module" crossorigin src="./assets/index-BMdrqFKu.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/three-core-C8hATvdc.js">
-  <link rel="modulepreload" crossorigin href="./assets/three-renderer-iP9EjUy0.js">
-  <link rel="modulepreload" crossorigin href="./assets/quarks-POofyiyR.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-BrLwHBDH.css">
+  <script type="module" crossorigin src="./assets/index-wq_wXH5Q.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-core-DfWblmh3.js">
+  <link rel="modulepreload" crossorigin href="./assets/three-renderer-3ZMNFwTV.js">
+  <link rel="modulepreload" crossorigin href="./assets/quarks-ve_BlLre.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-BfUCwah6.css">
 <link rel="manifest" href="./manifest.webmanifest"></head>
 <body data-mode="loading">
   <main>
     <div id="cabinet">
       <header>
-        <div id="stage"><svg viewBox="0 0 38 26" aria-hidden="true"><path fill="#42dfff" d="M1 1h10l8 9 8-9h10L19 20z"/><path fill="#1587ff" d="m0 9 19 14L38 9 19 26z"/><path fill="#ff763d" d="m14 1 5 6 5-6z"/></svg>Stage 01</div>
+        <div id="stage"><svg viewBox="0 0 38 26" aria-hidden="true"><path fill="#42dfff" d="M1 1h10l8 9 8-9h10L19 20z"/><path fill="#1587ff" d="m0 9 19 14L38 9 19 26z"/><path fill="#ff763d" d="m14 1 5 6 5-6z"/></svg><span id="reserves" title="Ships in reserve">×2</span></div>
         <div class="score">Score <output id="score">0000000</output></div>
         <nav>
+          <button id="mute" aria-label="Mute effects" aria-pressed="false"><svg viewBox="0 0 24 24"><path fill="currentColor" d="M2 9h4l6-5v16l-6-5H2z"/><path id="waves" fill="none" stroke="currentColor" stroke-width="2" d="M15 8q4 4 0 8m3-11q7 7 0 14"/></svg></button>
           <button id="fullscreen" hidden aria-label="Fullscreen"><svg viewBox="0 0 24 24"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15" fill="none" stroke="currentColor" stroke-width="2.3"/></svg></button>
           <button id="rate" title="Simulation speed" aria-label="Cycle simulation speed">1×</button>
           <button id="restart" title="Restart (R)" aria-label="Restart"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.5 7M4 3v7h7" fill="none" stroke="currentColor" stroke-width="2.3"/></svg></button>
           <button id="pause" title="Pause / resume (P)" aria-label="Pause" disabled><svg viewBox="0 0 24 24"><path fill="currentColor" d="M5 4h5v16H5zm9 0h5v16h-5z"/></svg></button>
         </nav>
       </header>
-      <section aria-label="Stage 1 opening">
+      <section aria-label="Stage 1">
         <canvas id="field" width="640" height="520"></canvas>
         <div class="edges"></div>
         <div id="intro">
@@ -55,10 +56,11 @@
               <use href="#letters"/>
             </g>
           </svg>
-          <div id="subtitle">Stage 01 &nbsp; / &nbsp; Opening</div>
+          <div id="subtitle">Stage 01</div>
         </div>
         <div id="notice" aria-live="polite"><small id="result"></small><h1 id="heading"></h1></div>
         <button id="launch" disabled>Loading</button>
+        <button id="end" hidden>End</button>
         <div id="install"><span id="offline" role="status" hidden></span><button id="update" hidden></button></div>
         <div id="progress"></div>
       </section>
