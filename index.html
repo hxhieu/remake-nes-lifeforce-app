@@ -14,11 +14,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Life Force • Stage 01</title>
-  <script type="module" crossorigin src="./assets/index-CiCGq8Aj.js"></script>
+  <script type="module" crossorigin src="./assets/index-CkQ2y0pS.js"></script>
   <link rel="modulepreload" crossorigin href="./assets/three-core-DfWblmh3.js">
   <link rel="modulepreload" crossorigin href="./assets/three-renderer-3ZMNFwTV.js">
   <link rel="modulepreload" crossorigin href="./assets/quarks-ve_BlLre.js">
-  <link rel="stylesheet" crossorigin href="./assets/index-GiJcn7lc.css">
+  <link rel="stylesheet" crossorigin href="./assets/index-C9dLL5Yr.css">
 <link rel="manifest" href="./manifest.webmanifest"></head>
 <body data-mode="loading">
   <main>
@@ -93,5 +93,22 @@
       <button id="fire">Fire</button>
     </div>
   </main>
+  <dialog id="license" aria-labelledby="license-title" aria-describedby="license-summary">
+    <h2 id="license-title">Personal play only</h2>
+    <p id="license-summary">You can play online or offline. You may not resell, redistribute or rehost the game or its assets.</p>
+    <dl>
+      <dt>Remake graphics</dt><dd>© 2026 Hugh Hoang</dd>
+      <dt>Original game music &amp; sounds</dt><dd>© Konami</dd>
+    </dl>
+    <div class="acknowledgment">
+      <input id="license-read" type="checkbox" autofocus aria-labelledby="read-text license-link">
+      <label for="license-read" id="read-text">I have read the</label>
+      <a id="license-link" href="./LICENSE.txt" target="_blank" rel="noopener">license<svg aria-hidden="true" viewBox="0 0 16 16"><path d="M8 3H3v10h10V8M7 9l7-7M9 2h5v5"/></svg></a>
+    </div>
+    <div class="license-actions">
+      <button id="license-back">Back</button>
+      <button id="license-accept" disabled>Accept</button>
+    </div>
+  </dialog>
 </body>
 </html>
