@@ -1,0 +1,45 @@
+Life Force fan remake
+Personal play license
+
+Copyright and ownership
+
+Copyright © 2026 Hugh Hoang <hugh.hoang@gmail.com>. All rights reserved.
+This notice covers all original graphics created for this remake, including
+3D models, textures, animations, icons and interface artwork.
+
+All music and sound assets from the original Life Force game © Konami.
+Konami retains its rights in the original game, including its artwork,
+character designs and trademarks. This is an unofficial fan project.
+
+Personal play
+
+Hugh Hoang grants you a limited, nonexclusive, nontransferable license to
+play the build available at the following address for personal,
+noncommercial use only.
+
+https://hxhieu.github.io/remake-nes-lifeforce-app/
+
+You may install the web app and keep the local copies your browser makes
+for online and offline play on your devices. You may share the link.
+
+Restrictions
+
+These restrictions apply to the game and its individual assets, whether
+modified or unchanged, unless the relevant rights holders give prior
+written permission.
+
+  - No sale, resale, rental or paid access.
+  - No redistribution, including giving copies away for free.
+  - No rehosting, mirroring or serving copies from another site or server.
+
+Scope
+
+This license covers only rights Hugh Hoang controls. It grants no rights
+in Konami's material. Third-party software remains subject to its own
+licenses, as listed in THIRD-PARTY.txt.
+
+Nothing here limits rights you have under applicable law or GitHub's
+Terms of Service, including viewing and forking on GitHub. All rights
+not expressly granted are reserved.
+
+For permission to use Hugh Hoang's work, contact hugh.hoang@gmail.com.
