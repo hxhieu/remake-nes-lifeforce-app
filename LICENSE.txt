@@ -1,4 +1,4 @@
-Life Force fan remake
+Life Force — Unofficial Fan Remake
 Personal play license
 
 Copyright and ownership
@@ -7,9 +7,12 @@ Copyright © 2026 Hugh Hoang <hugh.hoang@gmail.com>. All rights reserved.
 This notice covers all original graphics created for this remake, including
 3D models, textures, animations, icons and interface artwork.
 
-All music and sound assets from the original Life Force game © Konami.
-Konami retains its rights in the original game, including its artwork,
-character designs and trademarks. This is an unofficial fan project.
+All music and sound effects included in this remake were created
+specifically for this project.
+
+Life Force and its original characters, designs and trademarks remain
+the property of Konami. This is an unofficial, noncommercial fan project
+and is not affiliated with, sponsored by or endorsed by Konami.
 
 Personal play
 
